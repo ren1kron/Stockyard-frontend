@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "Stockyard-frontend",
-    "slug": "Stockyard-frontend",
+    "name": "Stockyard",
+    "slug": "stockyard-frontend",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "stockyardfrontend",
+    "scheme": "stockyard",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
@@ -38,7 +38,8 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      "expo-secure-store"
     ],
     "experiments": {
       "typedRoutes": true,

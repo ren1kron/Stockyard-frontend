@@ -1,0 +1,15 @@
+export const palette = {
+  background: '#F7F8FA',
+  surface: '#FFFFFF',
+  surfaceAlt: '#EEF2F6',
+  text: '#111827',
+  muted: '#667085',
+  border: '#D7DCE3',
+  primary: '#0A7C66',
+  primaryDark: '#075F4E',
+  accent: '#2563EB',
+  danger: '#B42318',
+  warning: '#B54708',
+  positive: '#087443',
+  negative: '#B42318',
+};
